@@ -15,6 +15,8 @@ Welcome to the ezForge community! This repository hosts our public **GitHub Disc
 
 ## Guidelines
 
+All participation is covered by our [Code of Conduct](CODE_OF_CONDUCT.md).
+
 - **Be respectful.** Treat everyone with kindness and professionalism.
 - **Search first.** Check existing discussions before creating a new one.
 - **Stay on topic.** Use the appropriate category for your post.
